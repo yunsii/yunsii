@@ -21,8 +21,8 @@ No activity tracked
 
 ```text
 Total Stars Earned      932
-Total Commits           6412
-Total Commits (2026)    2402                 ╔═╗
+Total Commits           6399
+Total Commits (2026)    3637                 ╔═╗
 Total PRs               108                  ╠═╣
 Total Issues            228                  ╩ ╩
 Contributed to (2026)   7
